@@ -1,0 +1,19 @@
+,150427,1,Load SMT Parts,-,No,616522,0,0.32934,1
+,150427,2,AEI S/N Label,-,Yes,616522,0,,1
+,150427,3,Paste Verification,-Lead Free,No,616522,0,0.00478,1
+,150427,4,SMT Process Bottom (FO),-Waive IPC Compliance for U1001 and F1000,No,616522,0,2.756512,1
+,150427,5,AOI Bottom,-,No,616522,0,1.749194,1
+,150427,6,Insert/Preform Components (FO),- Pre-SSM Top,No,616522,0,1.324159,1
+,150427,7,SSM Top (FO),-,No,616522,0,1.495967,1
+,150427,8,Post-SSM Inspection,-,No,616522,0,2.39446,1
+,150427,9,Handsolder,"-H709, H710 & H711.",No,616522,0,4.496613,1
+,150427,10,Handsolder Inspection,-,No,616522,0,0.996981,1
+,150427,11,Board Wash,-,No,616522,0,0.07,1
+,150427,12,Depanelize,-Partial Depanelization Only By Hand,No,616522,0,0.064321,1
+,150427,13,Test,-,No,616522,0,5.132159,1
+,150427,14,Conformal Coating,-,No,616522,0,7.880799,1
+,150427,15,Customer Label,-,No,616522,0,0.587925,1
+,150427,16,Depanelize,-Remove the breakaways after conformal coating.,No,616522,0,0.573061,1
+,150427,17,5% Inspection,-,No,616522,0,0.535566,1
+,150427,18,Pack units,-Use PN 110277 for shipping,No,616522,0,0.109282,1
+,150427,19,WIP Receipt,-,No,616522,0,0.142541,1
