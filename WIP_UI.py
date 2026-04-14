@@ -1,6 +1,21 @@
 
 import ttkbootstrap as ttk
 from ttkbootstrap.constants import *
+from enum import Enum, auto
+
+
+class TestStep(Enum):
+    INIT = auto()
+    CONFIG = auto()
+    SETTINGS = auto()
+    TEST_1 = auto()
+
+class TestState(Enum):
+    RUN = auto()
+    STOP = auto()
+    PASS = auto()
+    FAIL = auto()
+    ERROR = auto()
 
 
 """Create Main UI."""
